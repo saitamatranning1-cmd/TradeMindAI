@@ -1,1 +1,1 @@
-# TradeMindAI
+ TradeMindAI
